@@ -7,7 +7,7 @@ import java.time.OffsetDateTime;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public record Stop(String departure, String platform, Integer delay, Prognosis prognosis) {
-    OffsetDateTime effectiveDeparture() {
+    public OffsetDateTime effectiveDeparture() {
         if (prognosis != null && prognosis.departure() != null) {
             return TimeFormatter.parse(prognosis.departure());
         }

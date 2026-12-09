@@ -5,4 +5,4 @@ import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.util.List;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
-public record StationboardResponse(Station station, List<Entry> stationboard) {}
+public record StationboardResponse(List<Entry> stationboard) {}
