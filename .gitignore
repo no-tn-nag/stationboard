@@ -40,3 +40,4 @@ build/
 
 # IntelliJ
 .idea/
+/dependency-reduced-pom.xml

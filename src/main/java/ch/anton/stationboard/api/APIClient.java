@@ -37,7 +37,7 @@ public class APIClient {
     }
 
     private static Departure toDeparture(Entry e) {
-        return new Departure(e.category() + e.number(), e.to(), e.stop().effectiveDeparture(), e.stop().platform());
+        return new Departure(e.number(), e.to(), e.stop().effectiveDeparture(), e.stop().platform());
     }
 }
 
